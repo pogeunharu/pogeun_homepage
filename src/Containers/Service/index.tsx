@@ -21,11 +21,11 @@ const ServiceScreen = ({ isColumn, setIsColumn }: Props) => {
     },
     {
       value: "standard",
-      label: `표준형${currentValue?.durationType == 1 ? "(10일)" : currentValue?.durationType == 2 ? "(15일)" : "(20일)"}`,
+      label: `표준형${currentValue?.durationType == 1 ? "(10일)" : currentValue?.durationType == 2 ? "(15일)" : "(25일)"}`,
     },
     {
       value: "long",
-      label: `연장형${currentValue?.durationType == 1 ? "(15일)" : currentValue?.durationType == 2 ? "(25일)" : "(40일)"}`,
+      label: `연장형${currentValue?.durationType == 1 ? "(15일)" : currentValue?.durationType == 2 ? "(20일)" : "(40일)"}`,
     },
   ];
 
