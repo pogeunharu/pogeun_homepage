@@ -1,0 +1,632 @@
+.pogeun-about {
+  color: #333;
+  background: #fff;
+  overflow: hidden;
+}
+
+.pogeun-about *,
+.pogeun-about *::before,
+.pogeun-about *::after {
+  box-sizing: border-box;
+}
+
+.section {
+  padding: 140px 0;
+}
+
+.section-inner {
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.section-inner button {
+  min-width: 180px;
+
+  padding: 15px 30px;
+
+  border: 0;
+  border-radius: 3px;
+
+  background: #b27c2b;
+  color: #fff;
+
+  font-size: 14px;
+
+  cursor: pointer;
+
+  transition: background 0.2s ease;
+}
+
+.section-label {
+  margin: 0 0 22px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  color: #a7762e;
+}
+
+.section-heading h2,
+.intro-content h2,
+.care-heading h2,
+.manager-content h2 {
+  margin: 0;
+  font-size: clamp(36px, 4vw, 58px);
+  line-height: 1.18;
+  font-weight: 300;
+  letter-spacing: -0.045em;
+  color: #333;
+}
+
+.section-heading h2 strong,
+.intro-content h2 strong,
+.care-heading h2 strong,
+.manager-content h2 strong {
+  font-weight: 600;
+}
+
+/* HERO */
+
+.about-hero {
+  position: relative;
+  height: min(760px, 82vh);
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(30, 25, 20, 0.2), rgba(30, 25, 20, 0.08)),
+    url("images/introduce_main.png") center / cover no-repeat;
+}
+
+.about-hero-content {
+  position: relative;
+  z-index: 2;
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+  color: white;
+}
+
+.about-eyebrow {
+  margin-bottom: 30px;
+  font-size: 12px;
+  letter-spacing: 0.2em;
+}
+
+.about-hero h1 {
+  margin: 0;
+  font-size: clamp(54px, 7vw, 92px);
+  line-height: 1.05;
+  font-weight: 300;
+  letter-spacing: -0.06em;
+}
+
+.about-hero-description {
+  margin-top: 32px;
+  font-size: 18px;
+  line-height: 1.8;
+  font-weight: 300;
+}
+
+.hero-scroll {
+  position: absolute;
+  z-index: 2;
+  bottom: 38px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  text-align: center;
+}
+
+.hero-scroll span {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 9px;
+  letter-spacing: 0.2em;
+}
+
+.scroll-line {
+  width: 1px;
+  height: 55px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+/* INTRO */
+
+.about-intro {
+  background: #fff;
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1fr;
+  gap: 100px;
+  align-items: center;
+}
+
+.intro-image {
+  height: 620px;
+}
+
+.image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  padding: 30px;
+  background:
+    /* linear-gradient(145deg, rgba(255, 255, 255, 0.05), rgba(70, 45, 20, 0.18)), */ url("/images/logo_nucci.png")
+    center / 60% auto no-repeat;
+}
+
+.image-placeholder span {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+}
+
+.intro-content {
+  max-width: 820px;
+}
+
+.intro-line,
+.manager-line {
+  width: 42px;
+  height: 1px;
+  margin: 35px 0;
+  background: #a7762e;
+}
+
+.intro-content p:not(.section-label) {
+  margin: 0 0 18px;
+  font-size: 15px;
+  line-height: 1.9;
+  color: #777;
+  word-break: keep-all;
+}
+
+/* VALUES */
+
+.about-values {
+  background: #f8f6f2;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  margin-top: 80px;
+  background: #ded9d1;
+}
+
+.value-card {
+  min-height: 290px;
+  padding: 42px 34px;
+  background: #f8f6f2;
+}
+
+.value-number {
+  display: block;
+  margin-bottom: 55px;
+  color: #a7762e;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+}
+
+.value-card h3 {
+  margin: 0 0 20px;
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+}
+
+.value-card p {
+  margin: 0;
+  color: #777;
+  font-size: 14px;
+  line-height: 1.8;
+  word-break: keep-all;
+}
+
+/* CARE */
+
+.about-care {
+  background: #fff;
+}
+
+.care-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.care-heading-description {
+  margin: 0;
+  color: #888;
+  font-size: 14px;
+  line-height: 1.8;
+  text-align: right;
+}
+
+.care-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 75px;
+}
+
+.care-card {
+  min-height: 300px;
+  padding: 45px;
+  background: #f7f5f1;
+}
+
+.care-card-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid #ddd8d0;
+}
+
+.care-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #a7762e;
+}
+
+.care-card h3 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+}
+
+.care-card ul {
+  padding: 25px 0 0;
+  margin: 0;
+  list-style: none;
+}
+
+.care-card li {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+  color: #666;
+  font-size: 14px;
+}
+
+.care-card li span {
+  color: #a7762e;
+}
+
+/* PROCESS */
+
+.about-process {
+  background: #f8f6f2;
+}
+
+.centered {
+  text-align: center;
+}
+
+.centered > p:last-child {
+  margin-top: 25px;
+  color: #888;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.process-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 80px;
+}
+
+.process-item {
+  position: relative;
+  padding: 0 30px;
+  text-align: center;
+}
+
+.process-number-about {
+  width: 68px;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 25px;
+  /* border: 1px solid #cfc8bd; */
+  border-radius: 50%;
+  color: #a7762e;
+  font-size: 13px;
+}
+
+.process-text h3 {
+  margin: 0 0 12px;
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.process-text p {
+  margin: 0;
+  color: #888;
+  font-size: 13px;
+  line-height: 1.7;
+  word-break: keep-all;
+}
+
+.process-arrow {
+  position: absolute;
+  top: 33px;
+  right: -8px;
+  color: #b7afa4;
+  font-size: 20px;
+}
+
+/* MANAGER */
+
+.about-manager {
+  background: #fff;
+}
+
+.manager-grid {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  gap: 100px;
+  align-items: center;
+}
+
+.manager-content {
+  max-width: 800px;
+}
+
+.manager-content > p:not(.section-label) {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.9;
+  word-break: keep-all;
+}
+
+.manager-image {
+  height: 620px;
+}
+
+.manager-points {
+  margin-top: 45px;
+  border-top: 1px solid #ddd;
+}
+
+.manager-points div {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.manager-points strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.manager-points span {
+  color: #888;
+  font-size: 13px;
+}
+
+/* MESSAGE */
+
+.about-message {
+  position: relative;
+  min-height: 700px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    linear-gradient(rgba(35, 28, 20, 0.45), rgba(35, 28, 20, 0.55)),
+    url("/images/pogeun-about-message.jpg") center / cover no-repeat;
+  color: white;
+  text-align: center;
+}
+
+.message-content {
+  position: relative;
+  z-index: 2;
+}
+
+.message-content > p:first-child {
+  margin-bottom: 35px;
+  font-size: 11px;
+  letter-spacing: 0.25em;
+}
+
+.message-content h2 {
+  margin: 0;
+  font-size: clamp(40px, 5vw, 68px);
+  line-height: 1.25;
+  font-weight: 300;
+  letter-spacing: -0.05em;
+}
+
+.message-content h2 strong {
+  font-weight: 600;
+}
+
+.message-divider {
+  display: block;
+  width: 35px;
+  height: 1px;
+  margin: 38px auto;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.message-description {
+  font-size: 14px;
+  line-height: 2;
+  font-weight: 300;
+}
+
+/* CONTACT */
+
+.about-contact {
+  padding: 150px 0;
+  background: #f8f6f2;
+}
+
+.contact-inner {
+  text-align: center;
+}
+
+.contact-inner h2 {
+  margin: 0;
+  color: #333;
+  font-size: clamp(46px, 5vw, 70px);
+  line-height: 1.15;
+  font-weight: 300;
+  letter-spacing: -0.06em;
+}
+
+.contact-inner > p:not(.section-label) {
+  margin: 28px 0 40px;
+  color: #777;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.contact-button {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 280px;
+  padding: 21px 40px;
+  border: 1px solid #a7762e;
+  color: #ff9900;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.contact-button:hover {
+  background: #a7762e;
+  color: white;
+}
+
+.contact-button span {
+  margin-bottom: 6px;
+  font-size: 12px;
+}
+
+.contact-button strong {
+  font-size: 17px;
+  font-weight: 500;
+}
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+  .section {
+    padding: 90px 0;
+  }
+
+  .intro-grid,
+  .manager-grid {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .intro-image,
+  .manager-image {
+    height: 480px;
+  }
+
+  .image-placeholder {
+    background:
+    /* linear-gradient(145deg, rgba(255, 255, 255, 0.05), rgba(70, 45, 20, 0.18)), */ url("/images/logo_nucci.png")
+      center / 40% auto no-repeat;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .care-heading {
+    display: block;
+  }
+
+  .care-heading-description {
+    margin-top: 25px;
+    text-align: left;
+  }
+
+  .process-list {
+    grid-template-columns: 1fr 1fr;
+    gap: 50px 0;
+  }
+
+  .process-arrow {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .section-inner,
+  .about-hero-content {
+    width: calc(100% - 40px);
+  }
+
+  .about-hero {
+    height: 680px;
+    min-height: 0;
+  }
+
+  .about-hero h1 {
+    font-size: 53px;
+  }
+
+  .about-hero-description {
+    font-size: 16px;
+  }
+
+  .intro-image,
+  .manager-image {
+    height: 400px;
+  }
+
+  .values-grid,
+  .care-grid,
+  .process-list {
+    grid-template-columns: 1fr;
+  }
+
+  .value-card {
+    min-height: 240px;
+  }
+
+  .care-card {
+    padding: 32px;
+  }
+
+  .process-list {
+    gap: 40px;
+  }
+
+  .about-message {
+    min-height: 600px;
+  }
+
+  .message-content {
+    width: calc(100% - 40px);
+  }
+
+  .message-content h2 {
+    font-size: 39px;
+  }
+
+  .manager-points div {
+    gap: 20px;
+  }
+
+  .manager-points span {
+    text-align: right;
+  }
+}

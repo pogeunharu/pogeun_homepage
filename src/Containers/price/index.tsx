@@ -1,4 +1,4 @@
-import priceImage from "../../assets/Image/가격표4.png";
+import priceImage from "/images/가격표4.png";
 
 const PriceScreen = () => {
   return (
@@ -9,9 +9,11 @@ const PriceScreen = () => {
         alignItems: "center",
         marginTop: 30,
         overflowX: "auto",
+        borderRadius: 20,
+        background: "red",
       }}
     >
-      <div style={{ width: "95vw" }}>
+      <div style={{ width: "100%" }}>
         <img src={priceImage} width={"auto"} height={700} />
       </div>
     </div>

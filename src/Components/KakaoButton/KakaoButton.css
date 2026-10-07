@@ -1,0 +1,56 @@
+.kakao-button {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 12px 18px;
+
+  background: #f9df4f;
+  color: #3f372f;
+
+  border-radius: 30px;
+
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+
+  z-index: 9999;
+
+  transition: all 0.25s ease;
+}
+
+.kakao-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.16);
+}
+
+.kakao-icon {
+  width: 24px;
+  height: 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: url("/images/ic_kakao.png") center / cover;
+  color: #f9df4f;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .kakao-button {
+    right: 16px;
+    bottom: 16px;
+
+    padding: 11px 15px;
+    font-size: 13px;
+  }
+}

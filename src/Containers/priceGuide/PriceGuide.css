@@ -1,0 +1,418 @@
+/* =========================
+   PRICE GUIDE
+========================= */
+
+.price-guide {
+  width: 100%;
+  background: #fff;
+  color: #39332f;
+}
+
+/* =========================
+   COMMON
+========================= */
+
+.price-container {
+  width: min(1200px, 90%);
+  margin: 0 auto;
+}
+
+/* =========================
+   PAGE HEADER
+========================= */
+
+.price-header {
+  padding: 150px 20px 110px;
+  height: 450px;
+  background-image: url("images/priceguide_main1.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  text-align: center;
+}
+
+.price-header-inner {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.price-header-inner > span {
+  display: block;
+
+  margin-bottom: 20px;
+
+  color: #a7762e;
+
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.price-header h1 {
+  margin: 0;
+
+  color: #39332f;
+
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.price-header h1 strong {
+  color: #a7762e;
+  font-weight: 400;
+}
+
+.price-header p {
+  margin: 24px 0 0;
+
+  color: #817a74;
+
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================
+   SECTION TITLE
+========================= */
+
+.price-section-title {
+  margin-bottom: 60px;
+
+  text-align: center;
+}
+
+.price-section-title > span {
+  display: block;
+
+  margin-bottom: 16px;
+
+  color: #a7762e;
+
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.price-section-title h2 {
+  margin: 0;
+
+  color: #39332f;
+
+  font-size: 32px;
+  font-weight: 400;
+}
+
+.price-section-title p {
+  margin: 18px 0 0;
+
+  color: #817a74;
+
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================
+   ROUTINE
+========================= */
+
+.routine-section {
+  padding: 130px 0 150px;
+
+  background: #fff;
+}
+
+.routine-image-wrap {
+  width: 100%;
+  max-width: 1050px;
+
+  margin: 0 auto;
+
+  overflow: hidden;
+
+  border-radius: 4px;
+
+  background: #fff;
+
+  box-shadow: 0 15px 50px rgba(70, 55, 35, 0.08);
+}
+
+.routine-image-wrap img {
+  display: block;
+
+  width: 100%;
+  height: auto;
+}
+
+/* =========================
+   ADDITIONAL FEE
+========================= */
+
+.extra-fee-section {
+  padding: 130px 0 150px;
+
+  background: #faf8f5;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+.fee-table-wrap {
+  width: 100%;
+
+  overflow-x: auto;
+
+  background: #fff;
+
+  border-top: 2px solid #a7762e;
+
+  box-shadow: 0 10px 35px rgba(70, 55, 35, 0.05);
+}
+
+.fee-table {
+  width: 100%;
+
+  min-width: 850px;
+
+  border-collapse: collapse;
+
+  table-layout: fixed;
+
+  font-size: 13px;
+}
+
+.fee-table th {
+  padding: 18px 10px;
+
+  background: #f7f4ef;
+
+  color: #39332f;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  line-height: 1.5;
+
+  border-bottom: 1px solid #ddd6cc;
+  border-right: 1px solid #e8e3dc;
+}
+
+.fee-table th:first-child {
+  width: 25%;
+}
+
+.fee-table th:last-child {
+  border-right: none;
+}
+
+.fee-table td {
+  padding: 18px 10px;
+
+  color: #59524b;
+
+  text-align: center;
+
+  line-height: 1.6;
+
+  border-bottom: 1px solid #e7e2dc;
+  border-right: 1px solid #eeeae4;
+
+  word-break: keep-all;
+}
+
+.fee-table td:last-child {
+  border-right: none;
+}
+
+.fee-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.fee-table tbody tr:hover {
+  background: #fdfbf8;
+}
+
+.fee-table td:first-child {
+  color: #39332f;
+  font-weight: 500;
+}
+
+.fee-table td span {
+  color: #817a74;
+  font-size: 12px;
+}
+
+/* =========================
+   NOTICE
+========================= */
+
+.fee-notice {
+  display: flex;
+  gap: 8px;
+
+  margin-top: 22px;
+
+  color: #8b837b;
+
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.fee-notice > span {
+  color: #a7762e;
+  flex-shrink: 0;
+}
+
+.fee-notice p {
+  margin: 0;
+}
+
+/* =========================
+   TABLE SCROLLBAR
+========================= */
+
+.fee-table-wrap::-webkit-scrollbar {
+  height: 6px;
+}
+
+.fee-table-wrap::-webkit-scrollbar-track {
+  background: #f2eee8;
+}
+
+.fee-table-wrap::-webkit-scrollbar-thumb {
+  background: #cbb89c;
+  border-radius: 10px;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+  .price-header {
+    padding: 120px 20px 90px;
+  }
+
+  .price-header h1 {
+    font-size: 34px;
+  }
+
+  .routine-section,
+  .extra-fee-section {
+    padding: 100px 0 110px;
+  }
+
+  .price-section-title {
+    margin-bottom: 45px;
+  }
+
+  .price-section-title h2 {
+    font-size: 28px;
+  }
+
+  .routine-image-wrap {
+    max-width: 100%;
+  }
+  .service-container {
+    width: min(100% - 50px, 900px);
+  }
+}
+
+/* =========================================================
+   PRICE
+========================================================= */
+
+.price-section {
+  background: #fff;
+}
+
+.price-table-box {
+  width: 100%;
+
+  overflow-x: auto;
+}
+.service-container {
+  width: min(1400px, calc(100% - 80px));
+  margin: 0 auto;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .price-container {
+    width: calc(100% - 32px);
+  }
+
+  .price-header {
+    padding: 100px 16px 80px;
+  }
+
+  .price-header-inner > span {
+    font-size: 9px;
+    letter-spacing: 2.5px;
+  }
+
+  .price-header h1 {
+    font-size: 30px;
+  }
+
+  .price-header p {
+    font-size: 12px;
+  }
+
+  .routine-section,
+  .extra-fee-section {
+    padding: 80px 0 90px;
+  }
+
+  .price-section-title {
+    margin-bottom: 35px;
+  }
+
+  .price-section-title > span {
+    margin-bottom: 12px;
+
+    font-size: 9px;
+    letter-spacing: 2.5px;
+  }
+
+  .price-section-title h2 {
+    font-size: 25px;
+  }
+
+  .price-section-title p {
+    font-size: 12px;
+  }
+
+  .routine-image-wrap {
+    border-radius: 2px;
+
+    box-shadow: 0 8px 25px rgba(70, 55, 35, 0.06);
+  }
+
+  .fee-table {
+    min-width: 850px;
+
+    font-size: 12px;
+  }
+
+  .fee-table th {
+    padding: 15px 8px;
+    font-size: 12px;
+  }
+
+  .fee-table td {
+    padding: 15px 8px;
+  }
+
+  .fee-notice {
+    font-size: 11px;
+  }
+
+  .service-container {
+    width: calc(100% - 32px);
+  }
+}
