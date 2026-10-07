@@ -74,7 +74,7 @@
   align-items: center;
   background:
     linear-gradient(90deg, rgba(30, 25, 20, 0.2), rgba(30, 25, 20, 0.08)),
-    url("images/introduce_main.png") center / cover no-repeat;
+    url("/images/introduce_main.png") center / cover no-repeat;
 }
 
 .about-hero-content {
