@@ -45,28 +45,28 @@ const PriceTable = () => {
             <td rowSpan={3}>10</td>
             <td rowSpan={3}>15</td>
 
-            <td rowSpan={3}>732</td>
-            <td rowSpan={3}>1,464</td>
-            <td rowSpan={3}>2,196</td>
+            <td rowSpan={3}>756</td>
+            <td rowSpan={3}>1,512</td>
+            <td rowSpan={3}>2,268</td>
 
-            <td>659</td>
-            <td>1,165</td>
-            <td>1,525</td>
+            <td>680</td>
+            <td>1,203</td>
+            <td>1,575</td>
           </tr>
 
           <tr>
             <td>A-통합-①형</td>
 
-            <td>569</td>
-            <td>1,002</td>
-            <td>1,303</td>
+            <td>588</td>
+            <td>1,035</td>
+            <td>1,345</td>
           </tr>
           <tr>
             <td>A-라-①형</td>
 
-            <td>456</td>
-            <td>764</td>
-            <td>1,035</td>
+            <td>471</td>
+            <td>789</td>
+            <td>1,069</td>
           </tr>
           <tr>
             <td rowSpan={3}>둘째아</td>
@@ -77,27 +77,27 @@ const PriceTable = () => {
             <td rowSpan={3}>15</td>
             <td rowSpan={3}>20</td>
 
-            <td rowSpan={3}>1,464</td>
-            <td rowSpan={3}>2,196</td>
-            <td rowSpan={3}>2,928</td>
+            <td rowSpan={3}>1,512</td>
+            <td rowSpan={3}>2,268</td>
+            <td rowSpan={3}>3,024</td>
 
-            <td>1,345</td>
-            <td>1,794</td>
-            <td>2,094</td>
+            <td>1,389</td>
+            <td>1,852</td>
+            <td>2,163</td>
           </tr>
           <tr>
             <td>A-통합-②형</td>
 
-            <td>1,165</td>
-            <td>1,525</td>
-            <td>1,767</td>
+            <td>1,203</td>
+            <td>1,575</td>
+            <td>1,825</td>
           </tr>
           <tr>
             <td>A-라-②형</td>
 
-            <td>943</td>
-            <td>1,193</td>
-            <td>1,440</td>
+            <td>973</td>
+            <td>1,232</td>
+            <td>1,487</td>
           </tr>
           <tr>
             <td rowSpan={3}>셋째아 이상</td>
@@ -108,27 +108,27 @@ const PriceTable = () => {
             <td rowSpan={3}>15</td>
             <td rowSpan={3}>20</td>
 
-            <td rowSpan={3}>1,464</td>
-            <td rowSpan={3}>2,196</td>
-            <td rowSpan={3}>2,928</td>
+            <td rowSpan={3}>1,512</td>
+            <td rowSpan={3}>2,268</td>
+            <td rowSpan={3}>3,024</td>
 
-            <td>1,374</td>
-            <td>1,838</td>
-            <td>2,154</td>
+            <td>1,419</td>
+            <td>1,898</td>
+            <td>2,224</td>
           </tr>
           <tr>
             <td>A-통합-③형</td>
 
-            <td>1,195</td>
-            <td>1,548</td>
-            <td>1,797</td>
+            <td>1,235</td>
+            <td>1,599</td>
+            <td>1,856</td>
           </tr>
           <tr>
             <td>A-라-③형</td>
 
-            <td>973</td>
-            <td>1,236</td>
-            <td>1,499</td>
+            <td>1,005</td>
+            <td>1,276</td>
+            <td>1,549</td>
           </tr>
           {/* =========================
                     쌍태아
@@ -144,29 +144,29 @@ const PriceTable = () => {
             <td rowSpan={3}>15</td>
             <td rowSpan={3}>20</td>
 
-            <td rowSpan={3}>1,832</td>
-            <td rowSpan={3}>2,748</td>
-            <td rowSpan={3}>3,664</td>
+            <td rowSpan={3}>1,888</td>
+            <td rowSpan={3}>2,832</td>
+            <td rowSpan={3}>3,776</td>
 
-            <td>1,758</td>
-            <td>2,357</td>
-            <td>2,771</td>
+            <td>1,812</td>
+            <td>2,429</td>
+            <td>2,855</td>
           </tr>
 
           <tr>
             <td>B-통합-①형</td>
 
-            <td>1,572</td>
-            <td>2,050</td>
-            <td>2,436</td>
+            <td>1,620</td>
+            <td>2,113</td>
+            <td>2,511</td>
           </tr>
 
           <tr>
             <td>B-라-①형</td>
 
-            <td>1,274</td>
-            <td>1,605</td>
-            <td>1,952</td>
+            <td>1,313</td>
+            <td>1,654</td>
+            <td>2,012</td>
           </tr>
 
           <tr>
@@ -178,29 +178,29 @@ const PriceTable = () => {
             <td rowSpan={3}>15</td>
             <td rowSpan={3}>20</td>
 
-            <td rowSpan={3}>2,848</td>
-            <td rowSpan={3}>4,272</td>
-            <td rowSpan={3}>5,696</td>
+            <td rowSpan={3}>2,928</td>
+            <td rowSpan={3}>4,392</td>
+            <td rowSpan={3}>5,856</td>
 
-            <td>2,614</td>
-            <td>3,478</td>
-            <td>4,289</td>
+            <td>2,687</td>
+            <td>3,576</td>
+            <td>4,409</td>
           </tr>
 
           <tr>
             <td>B-통합-②형</td>
 
-            <td>2,369</td>
-            <td>3,165</td>
-            <td>3,915</td>
+            <td>2,436</td>
+            <td>3,254</td>
+            <td>4,025</td>
           </tr>
 
           <tr>
             <td>B-라-②형</td>
 
-            <td>2,004</td>
-            <td>2,698</td>
-            <td>3,353</td>
+            <td>2,060</td>
+            <td>2,774</td>
+            <td>3,448</td>
           </tr>
 
           {/* =========================
@@ -217,29 +217,29 @@ const PriceTable = () => {
             <td rowSpan={3}>25</td>
             <td rowSpan={3}>40</td>
 
-            <td rowSpan={3}>5,544</td>
-            <td rowSpan={3}>9,240</td>
-            <td rowSpan={3}>14,784</td>
+            <td rowSpan={3}>5,688</td>
+            <td rowSpan={3}>9,480</td>
+            <td rowSpan={3}>15,168</td>
 
-            <td>5,431</td>
-            <td>8,303</td>
-            <td>12,088</td>
+            <td>5,572</td>
+            <td>8,519</td>
+            <td>12,402</td>
           </tr>
 
           <tr>
             <td>C-통합-①형</td>
 
-            <td>4,983</td>
-            <td>7,368</td>
-            <td>11,039</td>
+            <td>5,113</td>
+            <td>7,559</td>
+            <td>11,325</td>
           </tr>
 
           <tr>
             <td>C-라-①형</td>
 
-            <td>4,253</td>
-            <td>6,337</td>
-            <td>9,540</td>
+            <td>4,363</td>
+            <td>6,501</td>
+            <td>9,788</td>
           </tr>
 
           <tr>
@@ -251,29 +251,29 @@ const PriceTable = () => {
             <td rowSpan={3}>25</td>
             <td rowSpan={3}>40</td>
 
-            <td rowSpan={3}>6,408</td>
-            <td rowSpan={3}>10,680</td>
-            <td rowSpan={3}>17,088</td>
+            <td rowSpan={3}>6,588</td>
+            <td rowSpan={3}>10,980</td>
+            <td rowSpan={3}>17,568</td>
 
-            <td>6,278</td>
-            <td>9,596</td>
-            <td>13,968</td>
+            <td>6,454</td>
+            <td>9,866</td>
+            <td>14,361</td>
           </tr>
 
           <tr>
             <td>C-통합-②형</td>
 
-            <td>5,759</td>
-            <td>8,514</td>
-            <td>12,755</td>
+            <td>5,921</td>
+            <td>8,753</td>
+            <td>13,113</td>
           </tr>
 
           <tr>
             <td>C-라-②형</td>
 
-            <td>4,914</td>
-            <td>7,321</td>
-            <td>11,020</td>
+            <td>5,052</td>
+            <td>7,527</td>
+            <td>11,330</td>
           </tr>
 
           {/* =========================
@@ -291,29 +291,29 @@ const PriceTable = () => {
             <td rowSpan={3}>25</td>
             <td rowSpan={3}>40</td>
 
-            <td rowSpan={3}>5,976</td>
-            <td rowSpan={3}>9,960</td>
-            <td rowSpan={3}>15,936</td>
+            <td rowSpan={3}>6,114</td>
+            <td rowSpan={3}>10,240</td>
+            <td rowSpan={3}>16,384</td>
 
-            <td>5,854</td>
-            <td>8,952</td>
-            <td>13,035</td>
+            <td>6,019</td>
+            <td>9,204</td>
+            <td>13,401</td>
           </tr>
 
           <tr>
             <td>D-통합-①형</td>
 
-            <td>5,372</td>
-            <td>7,946</td>
-            <td>11,906</td>
+            <td>5,523</td>
+            <td>8,170</td>
+            <td>12,241</td>
           </tr>
 
           <tr>
             <td>D-라-①형</td>
 
-            <td>4,586</td>
-            <td>6,836</td>
-            <td>10,293</td>
+            <td>4,715</td>
+            <td>7,029</td>
+            <td>10,583</td>
           </tr>
 
           <tr>
@@ -325,29 +325,29 @@ const PriceTable = () => {
             <td rowSpan={3}>25</td>
             <td rowSpan={3}>40</td>
 
-            <td rowSpan={3}>8,544</td>
-            <td rowSpan={3}>14,240</td>
-            <td rowSpan={3}>22,784</td>
+            <td rowSpan={3}>8,784</td>
+            <td rowSpan={3}>14,640</td>
+            <td rowSpan={3}>23,424</td>
 
-            <td>8,369</td>
-            <td>12,789</td>
-            <td>18,604</td>
+            <td>8,604</td>
+            <td>13,149</td>
+            <td>19,127</td>
           </tr>
 
           <tr>
             <td>D-통합-②형</td>
 
-            <td>7,674</td>
-            <td>11,338</td>
-            <td>16,978</td>
+            <td>7,889</td>
+            <td>11,656</td>
+            <td>17,455</td>
           </tr>
 
           <tr>
             <td>D-라-②형</td>
 
-            <td>6,542</td>
-            <td>9,740</td>
-            <td>14,655</td>
+            <td>6,725</td>
+            <td>10,014</td>
+            <td>15,067</td>
           </tr>
         </tbody>
       </table>
