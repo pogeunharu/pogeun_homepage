@@ -242,7 +242,7 @@ export default function MainScreen() {
               <span className="section-label">GOVERNMENT SUPPORT</span>
 
               <h2>
-                산모·신생아 건강관리 서비스
+                2027년 산모·신생아 건강관리 서비스
                 <br />
                 <strong>비용 및 정부지원금 안내</strong>
               </h2>
