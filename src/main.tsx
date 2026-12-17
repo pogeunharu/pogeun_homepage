@@ -10,6 +10,7 @@ import AboutPogeunScreen from "./Containers/AboutPogeun/index.tsx";
 import PriceGuide from "./Containers/priceGuide/index.tsx";
 import ScrollToTop from "./Components/ScrollToTop/ScrollToTop.tsx";
 import KakaoButton from "./Components/KakaoButton/KakaoButton.tsx";
+import { Analytics } from "@vercel/analytics/react";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
@@ -23,6 +24,7 @@ createRoot(document.getElementById("root")!).render(
         <Route path="/aboutPogeun" element={<AboutPogeunScreen />} />
         <Route path="/priceGuide" element={<PriceGuide />} />
       </Routes>
+      <Analytics />
     </BrowserRouter>
   </StrictMode>,
 
